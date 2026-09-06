@@ -7,14 +7,14 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.{{ bundle }}
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.{{ bundle }}
   sha256: ae5caf54c5f1a77c2130b2bb05cdb0d11add8249474b4f757c7065c2ef421868
 
 build:
   entry_points:
     - faker=faker.cli:execute_from_command_line
 
-  number: 1009
+  number: 1010
   script: python -m pip install . -vvv
 
 requirements:
